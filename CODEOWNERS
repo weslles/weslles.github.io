@@ -1,0 +1,17 @@
+# 1. Dono Global (Revisor padrão para tudo)
+# O @dev-senior será chamado para qualquer alteração no repositório.
+*       @weslles
+
+# 2. Donos de uma pasta específica
+# Qualquer alteração dentro da pasta /backend/ solicitará a equipe de backend.
+#/assets/       @sua-organizacao/equipe-backend
+
+# 3. Múltiplos donos para um tipo de arquivo
+# Arquivos .sql exigirão revisão de ambos os desenvolvedores listados.
+*.sql   @dev-banco1 @dev-banco2
+*.html @weslles
+
+# 4. Ignorando regras anteriores para uma subpasta
+# O frontend é do @dev-front, mas os testes do frontend ficam com o @qa-tester.
+#/pasta/              @dev-front
+#/pasta/subpasta/        @qa-tester
