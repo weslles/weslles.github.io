@@ -8,7 +8,7 @@
 
 # 3. Múltiplos donos para um tipo de arquivo
 # Arquivos .sql exigirão revisão de ambos os desenvolvedores listados.
-*.sql   @dev-banco1 @dev-banco2
+#*.sql   @dev-banco1 @dev-banco2
 *.html @weslles
 
 # 4. Ignorando regras anteriores para uma subpasta
